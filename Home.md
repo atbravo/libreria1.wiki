@@ -18,8 +18,11 @@ En general, todo objeto cristalino permite que la luz pase a través de él y as
 
 Referencias de implementación:
 Fotos del CubeMap  para crear el skybox: https://learnopengl.com/Advanced-OpenGL/Cubemaps
+
 Skybox para el ambiente: https://webglfundamentals.org/webgl/lessons/webgl-skybox.html
+
 Environment map para las reflexiones básicas: https://webglfundamentals.org/webgl/lessons/webgl-environment-maps.html
+
 Guía teoría sobre refracciones (incluye implementación en ThreeJs que se adaptó para usarse sin la librería): https://tympanus.net/codrops/2019/10/29/real-time-multiside-refraction-in-three-steps/
 
 
