@@ -7,7 +7,9 @@ Link del código: https://jsfiddle.net/s8aufy46/
 Para este proyecto implemente una caja de cristal en webgl. Para crear la ilusión de un objeto cristalino se hace uso de reflexiones y refracciones calculadas en tiempo real sobre la superficie de la caja.  En el link presentado se puede ver el resultado obtenido junto con 3 formas de interactuar con la escena y cambiar el resultado visual, estas son:
 
 **1. Slider 'indiceRefracción':** Permite cambiar el índice de refracción del material del objeto. Note que cuando establece este valor en 1, el objeto no deforma la luz, pues un índice de refracción 1 indica que el material del objeto simulado tiene la misma densidad que el aire. 
+
 **2. Slider 'reflectividad':** Permite cambiar la proporción de la luz que refleja el cubo. Una reflectividad más baja indica que el objeto permite pasar mayor cantidad de luz, en cambio, una reflectividad más alta indica que una mayor proporción de la luz es reflejada. Esta proporción se sigue de las ecuaciones de Fresnel.
+
 **3. Checkbox 'Espejo':** Permite simular un cubo hecho de espejos, cuando el checkbox está activado, toda la luz que incide sobre el cubo es reflejada, ignorando los sliders anteriores. 
 
 Para lograr esta implementación se creó un skybox que envuelve la escena y representa el ambiente que será reflejado por el cubo, el cual fue situado en el centro. Adicionalmente, el cubo está rotando sobre los ejes X y Z, mientras que la cámara rota sobre el eje Y para que se pueda observar la forma en que el cubo interactúa con la luz desde todos los ángulos. Los cálculos de las reflexiones y refracciones se realizan mediante álgebra lineal básica que se sigue de las leyes de reflexión vistas en Física I y II. Los detalles técnicos se pueden consultar en los links de referencia al final, por ahora se introduce una pequeña explicación teoría del efecto que se quería lograr:
